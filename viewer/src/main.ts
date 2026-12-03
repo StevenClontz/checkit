@@ -1,8 +1,13 @@
 import App from './App.svelte';
 
-const app = new App({
-	target: document.getElementById("app"),
-	props: {}
-});
-
-export default app;
+// Chrome removed the native XSLTProcessor. xslt-polyfill installs a
+// libxslt/Wasm implementation on window; wait for its Wasm module to load
+// before mounting, since utils call XSLTProcessor synchronously.
+(async () => {
+	await import('xslt-polyfill');
+	await (window as any).xsltPolyfillReady();
+	new App({
+		target: document.getElementById("app"),
+		props: {}
+	});
+})();

@@ -26,6 +26,7 @@
     "mustache": "^4.2.0",
     "svelte-dragdroplist": "^1.1.1",
     "svelte-spa-router": "^3.2.0",
-    "sveltestrap": "^5.9.0"
+    "sveltestrap": "^5.9.0",
+    "xslt-polyfill": "^1.0.38"
   }
 }
