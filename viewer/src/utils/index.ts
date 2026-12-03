@@ -14,6 +14,7 @@ import ptxXsl from '../spatext/xsl/pretext.xsl?raw'
 // @ts-ignore
 import assessmentTemplate from '../templates/assessmentTemplate.tex?raw'
 
+// XSLTProcessor is provided by xslt-polyfill (loaded in main.ts)
 const parser = new DOMParser()
 
 export const outcomeToStx = (o:Outcome,seed:number) => {
